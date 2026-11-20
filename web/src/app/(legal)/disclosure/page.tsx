@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -33,13 +32,6 @@ export default function DisclosurePage() {
         </li>
         <li>We mark free options, and label affiliate links on business pages.</li>
       </ul>
-
-      <h2>Display ads</h2>
-      <p>
-        Some pages show ads from Google AdSense, always labeled &ldquo;Advertisement.&rdquo; Advertisers
-        don&apos;t choose or influence your results, and we never show ads inside the quiz. See our{" "}
-        <Link href="/privacy">privacy policy</Link> for how ad cookies work.
-      </p>
 
       <h2>Questions</h2>
       <p>Contact us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>

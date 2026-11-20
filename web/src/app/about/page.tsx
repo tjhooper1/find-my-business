@@ -62,8 +62,8 @@ export default function AboutPage() {
 
       <h2>How the site makes money</h2>
       <p>
-        {SITE_NAME} is free. It earns money from clearly labeled ads on some pages and from affiliate links to
-        tools and courses. Neither one affects your matches: the quiz scores businesses using only your answers.
+        {SITE_NAME} is free. It earns money from affiliate links to tools and courses. They don&apos;t
+        affect your matches: the quiz scores businesses using only your answers.
         Read the <Link href="/disclosure">affiliate disclosure</Link> for details.
       </p>
 

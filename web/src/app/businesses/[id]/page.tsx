@@ -13,7 +13,6 @@ import {
   type DimensionId,
   type TraitTarget,
 } from "find-my-business-engine";
-import { AdSlot } from "@/components/ad-slot";
 import { ResourceLink } from "@/components/resource-link";
 import { formatCostRange, MODE_LABEL, skillName } from "@/lib/format";
 
@@ -123,8 +122,6 @@ async function BusinessDetails({ params }: { params: PageProps<"/businesses/[id]
         )}
       </section>
 
-      {/* Ads only on pages with real content, never on template-only ones. */}
-      {guide && <AdSlot placement="business" className="mt-10" />}
 
       {guide && (
         <>

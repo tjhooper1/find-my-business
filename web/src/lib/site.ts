@@ -6,12 +6,4 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.sideque
 export const CONTACT_EMAIL = "support@sidequestbiz.com";
 export const GOVERNING_STATE = "North Carolina";
 
-export const LEGAL_UPDATED = "October 17, 2026";
-
-// AdSense. Publisher and slot ids are public (they ship in every page). A
-// placement renders nothing until it has a slot id from AdSense → Ads → By ad unit.
-export const ADSENSE_CLIENT = "ca-pub-9843431103518753";
-export const AD_SLOTS: Record<"business" | "results", string | undefined> = {
-  business: "1803437109",
-  results: undefined,
-};
+export const LEGAL_UPDATED = "November 19, 2026";
