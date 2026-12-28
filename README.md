@@ -33,6 +33,7 @@ engine/                   pure TS, zero runtime dependencies
   src/profile.ts          answers → 0–1 score per trait (+ evidence confidence)
   src/match.ts            fit score, hard constraints, readiness, explanations, diversity
   src/archetype.ts        founder type assignment and type pages
+  src/related.ts          similar businesses and suited founder types on business pages
   src/resources.ts        starter kits and courses (attached AFTER matching)
   src/data/               dimensions, 60 questions, 111 businesses, 12 archetypes,
                           58 resources, 30 long-form business guides

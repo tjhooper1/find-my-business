@@ -39,6 +39,7 @@
 | `profile.ts` | `computeProfile`: the weighted mean of the evidence per trait; 0.5 if there's none |
 | `match.ts` | `traitFit`, `fitScore`, `exclusionReasons`, `readiness`, `matchBusinesses` |
 | `archetype.ts` | `assignArchetype`, `archetypeGuide` (best fits, tough fits, related types) |
+| `related.ts` | `similarBusinesses`, `suitedTypes` for the business pages, derived from the same trait targets |
 | `resources.ts` | `starterKit` (one per need, in journey order), `coursesForSkills`, `resourceById` |
 
 ## The math

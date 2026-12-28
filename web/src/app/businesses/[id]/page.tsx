@@ -8,7 +8,9 @@ import {
   GUIDES,
   STAGES,
   coursesForSkills,
+  similarBusinesses,
   starterKit,
+  suitedTypes,
   type Business,
   type DimensionId,
   type TraitTarget,
@@ -122,6 +124,7 @@ async function BusinessDetails({ params }: { params: PageProps<"/businesses/[id]
         )}
       </section>
 
+      <SuitedTypes business={b} />
 
       {guide && (
         <>
@@ -171,6 +174,8 @@ async function BusinessDetails({ params }: { params: PageProps<"/businesses/[id]
 
       <StarterKit business={b} />
 
+      <SimilarBusinesses business={b} />
+
       <section className="mt-10 rounded-2xl bg-brand-soft p-6">
         <h2 className="text-xl font-bold">Is this the one for you?</h2>
         <p className="mt-2">
@@ -195,6 +200,66 @@ function BulletList({ items }: { items: string[] }) {
         <li key={item}>{item}</li>
       ))}
     </ul>
+  );
+}
+
+function SuitedTypes({ business }: { business: Business }) {
+  const types = suitedTypes(business);
+
+  return (
+    <section className="mt-10">
+      <h2 className="text-xl font-bold">
+        {types.length === 1 ? "The founder type this suits" : "Founder types this suits"}
+      </h2>
+      <p className="mt-1 text-sm text-muted">
+        Not sure which type you are?{" "}
+        <Link href="/quiz" className="underline hover:text-ink">
+          The quiz will tell you
+        </Link>
+        .
+      </p>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+        {types.map(({ archetype: a, shared }) => (
+          <li key={a.id}>
+            <Link
+              href={`/types/${a.id}`}
+              className="block h-full rounded-xl border border-line bg-surface p-4 hover:border-brand"
+            >
+              <span className="text-2xl" aria-hidden>
+                {a.emoji}
+              </span>
+              <span className="mt-1 block font-semibold">{a.name}</span>
+              <span className="mt-1 block text-sm text-muted">You {shared.join(", and you ")}.</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function SimilarBusinesses({ business }: { business: Business }) {
+  return (
+    <section className="mt-10">
+      <h2 className="text-xl font-bold">Similar businesses</h2>
+      <p className="mt-1 text-sm text-muted">Related work that tends to suit the same kind of person.</p>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {similarBusinesses(business).map((s) => (
+          <li key={s.id}>
+            <Link
+              href={`/businesses/${s.id}`}
+              className="block h-full rounded-xl border border-line bg-surface p-4 hover:border-brand"
+            >
+              <span className="block font-semibold">{s.name}</span>
+              <span className="mt-0.5 block text-sm text-muted">
+                {s.category} · {MODE_LABEL[s.mode]}
+              </span>
+              <span className="mt-2 block text-sm">{s.summary}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
