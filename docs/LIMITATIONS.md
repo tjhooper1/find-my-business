@@ -16,7 +16,7 @@
 - **Startup cost, hours per week and months to revenue are shown publicly but are marked as drafts in the code.** `data/businesses.ts` says: *"rough DRAFT estimates for matching and filtering only. Source them before publishing on any page."* They appear on business pages, result cards and the business browser.
   - SPEC §7.3 calls unsourced money claims an ethical and FTC problem.
   - Either source them, or label them clearly as rough estimates.
-- **Guides:** only 10 of 111 businesses have a reviewed write-up. The other 101 pages are thin and kept out of search on purpose.
+- **Guides:** only 20 of 111 businesses have a reviewed write-up. The other 91 pages are thin and kept out of search on purpose.
 - **No review dates:** the catalog has no "last reviewed" date or owner fields yet (SPEC §7.3).
 
 ## Product gaps (vs SPEC.md)

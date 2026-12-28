@@ -35,7 +35,7 @@ engine/                   pure TS, zero runtime dependencies
   src/archetype.ts        founder type assignment and type pages
   src/resources.ts        starter kits and courses (attached AFTER matching)
   src/data/               dimensions, 60 questions, 111 businesses, 12 archetypes,
-                          58 resources, 10 long-form business guides
+                          58 resources, 20 long-form business guides
   tests/                  data, engine, archetype and resource tests; personas.ts
 web/                      Next.js App Router + Tailwind
   src/app/quiz            one question per screen, saved in localStorage
