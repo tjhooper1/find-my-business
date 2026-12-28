@@ -61,3 +61,10 @@ body {
   background: var(--bg);
   color: var(--ink);
 }
+
+/* Tailwind 4 leaves buttons with the default arrow cursor. */
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
