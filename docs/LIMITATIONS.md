@@ -21,7 +21,7 @@
 
 ## Product gaps (vs SPEC.md)
 
-- **Results stay on one device.** There's no email capture, emailed report, shareable link or accounts. Clearing site data or switching devices loses them.
+- **Results stay on one device.** There's no email capture, emailed report, link to your own results or accounts. The share button only links to the public founder-type page. Clearing site data or switching devices loses them.
 - No match feedback, no funnel analytics (only page views and outbound-click log lines), and no A/B testing.
 - Constraints are coarse: five multiple-choice questions, with no location and no partial in-person flexibility.
 - **Skills:** a self-rated none/some/strong level on a short list, with no link to O*NET.

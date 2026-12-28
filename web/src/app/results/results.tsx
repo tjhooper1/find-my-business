@@ -14,6 +14,8 @@ import {
 } from "find-my-business-engine";
 import { EMPTY_QUIZ, quizStore, skillsStore, useHydrated, useStore } from "@/lib/storage";
 import { MatchCard } from "./match-card";
+import { RetakeQuiz } from "./retake-quiz";
+import { ShareType } from "./share-type";
 import { SkillsPicker } from "./skills-picker";
 
 /** Used for any constraint the user skipped: don't filter anything out. */
@@ -152,13 +154,7 @@ export function Results() {
       )}
 
       <div className="border-t border-line pt-8">
-        <Link
-          href="/quiz"
-          onClick={() => setQuiz(EMPTY_QUIZ)}
-          className="text-sm text-muted underline hover:text-ink"
-        >
-          Retake the quiz
-        </Link>
+        <RetakeQuiz onErase={() => setQuiz(EMPTY_QUIZ)} />
       </div>
     </div>
   );
@@ -192,6 +188,7 @@ function ProfileSummary({ profile }: { profile: Profile }) {
         <Link href={`/types/${primary.id}`} className="mt-4 inline-block font-semibold underline">
           Blind spots and advice for {primary.name.replace(/^The /, "")}s →
         </Link>
+        <ShareType type={primary} />
       </div>
 
       <h2 className="mt-8 text-xl font-bold">What makes you tick</h2>

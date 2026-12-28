@@ -71,7 +71,7 @@ Each entry: the decision, the alternatives, and the tradeoff accepted. Product-l
   - Works if anything server-side is degraded (SPEC §12).
   - Nothing sensitive is stored: personality and money answers never leave the device.
   - No database to run as a solo builder.
-- **Cost:** results live on one device. There's no shareable link and no way to email results (see D14).
+- **Cost:** results live on one device. There's no link to a person's own results (the share button links to the public founder-type page) and no way to email them (see D14).
 
 ## D10. Data as TypeScript, validated by tests
 
