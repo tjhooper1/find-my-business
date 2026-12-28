@@ -18,7 +18,7 @@
         sort → diversity pass (≤ 2 per category in top 5) → top / alsoConsider / notRightNow
                                                             │
  Business pages (static) ◄─── link ─────────────────────────┘
-   GUIDES[id] (20 written) · starterKit(business) · coursesForSkills(business.skills)
+   GUIDES[id] (30 written) · starterKit(business) · coursesForSkills(business.skills)
         │
         └─► /go/[id] ─► log {resource, affiliate, from-path} ─► 302 to partner URL
 ```
@@ -35,7 +35,7 @@
 | `data/businesses.ts` | 111 businesses: `traits {dim: [target, weight]}`, cost/hours/months (draft), flags, skills |
 | `data/archetypes.ts` | 12 founder types with trait targets, blind spots and advice |
 | `data/resources.ts` | 58 tools/courses, each tagged with a need, stage, scope and priority |
-| `data/guides.ts` | 20 long-form business write-ups (pages without one are `noindex`) |
+| `data/guides.ts` | 30 long-form business write-ups (pages without one are `noindex`) |
 | `profile.ts` | `computeProfile`: the weighted mean of the evidence per trait; 0.5 if there's none |
 | `match.ts` | `traitFit`, `fitScore`, `exclusionReasons`, `readiness`, `matchBusinesses` |
 | `archetype.ts` | `assignArchetype`, `archetypeGuide` (best fits, tough fits, related types) |

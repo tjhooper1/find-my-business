@@ -698,4 +698,364 @@ export const GUIDES: Record<string, BusinessGuide> = {
       "Last-minute changes of plan throw you off",
     ],
   },
+
+  "resume-career-coach": {
+    overview: [
+      "Résumé writers and career coaches help people get hired. Some of the work is writing: turning a messy work history into a clear, specific résumé and LinkedIn profile. The rest is coaching: deciding which jobs to aim for, practicing interviews and talking through offers.",
+      "Free AI tools can now produce a passable résumé, so typing one up isn't enough to charge for. Clients pay for your questions, your knowledge of how hiring works in their field and an honest outside view of what they're good at. Many arrive stressed or discouraged, so being steady and kind is part of the service.",
+    ],
+    typicalWeek: [
+      "Intake calls to dig out achievements clients forgot or undersold",
+      "Writing and revising a few résumés and LinkedIn profiles",
+      "Mock interviews over video, with specific feedback",
+      "Reading job postings in your clients' fields",
+      "Posting job search advice online and answering inquiries",
+    ],
+    firstCustomers: [
+      "Pick people whose hiring process you understand, such as nurses, teachers changing careers, new graduates or tech workers. Experience as a hiring manager or recruiter is a big selling point.",
+      "Help three to five people for free or cheap, and ask them to tell you when they get interviews.",
+      "Make before-and-after samples with every identifying detail changed.",
+      "Offer a résumé review at a low fixed price. Many people who buy one will want the full rewrite.",
+      "Share one useful tip at a time on LinkedIn, where people already are when they're job hunting.",
+      "Introduce yourself to career centers, alumni groups, workforce programs and outplacement firms.",
+    ],
+    pricing:
+      "Résumés and LinkedIn profiles are usually sold as fixed-price packages, with higher prices for senior roles. Coaching is sold per session or in bundles of three to six. Set the number of revisions and the turnaround time in advance, and charge extra for rush jobs.",
+    mistakes: [
+      "Promising a job or a number of interviews. You control the résumé, not the hiring",
+      "Making every client sound the same",
+      "Stretching the truth on someone's behalf",
+      "Including unlimited revisions",
+      "Depending only on one-time résumé sales, with no coaching or referrals behind them",
+    ],
+    skipIf: [
+      "You'd find it hard to spend your day around other people's stress",
+      "You've never hired anyone and don't want to learn how it works",
+      "You need clients who come back every month. Most leave once they're hired",
+    ],
+  },
+
+  "course-creator": {
+    overview: [
+      "Course creators package something they know into lessons people can take on their own schedule: video modules, worksheets, sometimes live calls or a community. Good topics lead to a clear result, like passing a certification, editing a first video or training a reactive dog.",
+      "It's often sold as passive income. In practice, making the course is the smaller half. The bigger half is building an audience that trusts you and finding new buyers after the first launch. It suits people who already teach, coach or share what they know and want to reach more people at once.",
+    ],
+    typicalWeek: [
+      "Making free content that helps people and brings in new email subscribers",
+      "Outlining, recording or updating lessons",
+      "Answering students' questions and noting where they get stuck",
+      "Improving your sales page and emails",
+      "Planning the next launch, workshop or partnership",
+    ],
+    firstCustomers: [
+      "Teach it live first, one-on-one or to a small group. You'll find out what confuses people before you record anything.",
+      "Describe the result in one sentence. If you can't say what someone will be able to do afterward, narrow the topic.",
+      "Presell a small live version before building the full course, and refund everyone if too few people sign up.",
+      "Start an email list right away, with a useful free guide or short lesson as the reason to join.",
+      "Record simply. Clear sound and a clear explanation matter more than an expensive camera.",
+      "Collect results and testimonials from the first group, and use them to sell the next one.",
+    ],
+    pricing:
+      "Usually a one-time price, with a payment plan for more expensive courses. Self-paced courses sell for less than ones with live sessions or feedback. Large course marketplaces bring traffic but often discount heavily and take a share. Selling on your own site keeps more of each sale, but you have to bring the buyers.",
+    mistakes: [
+      "Spending six months recording before anyone has paid",
+      "Covering everything you know rather than what gets someone to the result",
+      "Launching to no audience",
+      "Promising income or outcomes most students won't reach",
+      "Ignoring how few people finish, when finishers are the ones who recommend you",
+    ],
+    skipIf: [
+      "You need income within the next few months",
+      "Putting yourself out there and selling makes you want to hide",
+      "You haven't yet helped anyone get the result you'd be teaching",
+    ],
+  },
+
+  "subscription-box": {
+    overview: [
+      "A subscription box business sends customers a themed package on a schedule: regional snacks, craft kits, books, dog toys, fly-fishing gear. You choose or make the contents, pack the boxes, ship them and start again for next month.",
+      "The appeal is recurring income. The challenge is that you're running a small warehouse with a deadline, and people cancel when the novelty fades. The boxes that last serve a specific kind of person and give them a reason to stay past the third one.",
+    ],
+    typicalWeek: [
+      "Sourcing products and negotiating with suppliers for future boxes",
+      "Forecasting how many boxes to order for",
+      "Photographing the next box and promoting it",
+      "Answering questions about shipping, damage and cancellations",
+      "One very intense packing and shipping stretch each month",
+    ],
+    firstCustomers: [
+      "Choose a specific person, not a broad category. \"Watercolor beginners\" is easier to reach and shop for than \"art lovers.\"",
+      "Build a sample box and add up everything: products, box, filler, postage and payment fees. Weigh it, because shipping is where many ideas fall apart.",
+      "Sell a one-time version first, such as a holiday or gift box, to test demand without promising a year of deliveries.",
+      "Take preorders, so you know how many to buy.",
+      "Send boxes to a few small creators in your niche. Unboxing videos suit this business perfectly.",
+      "Before turning on automatic billing, read the renewal rules. Many states require clear terms, customer consent and an easy way to cancel.",
+    ],
+    pricing:
+      "A monthly price, with a discount for paying for three, six or twelve months upfront. Prepaid plans bring in cash early and cut cancellations, but remember that you still owe those boxes. Decide whether shipping is included or added, and check your margin again whenever postage goes up.",
+    mistakes: [
+      "Setting a price before knowing the packed weight and postage",
+      "Ordering stock for the subscribers you hope to have",
+      "Spending prepaid money before the boxes have shipped",
+      "Making it hard to cancel, which leads to payment disputes and can break the law",
+      "Watching new sign-ups while ignoring how many people leave",
+    ],
+    skipIf: [
+      "You don't have space for stock, or the back for a day of packing boxes",
+      "Hard monthly deadlines would hang over you",
+      "You can't afford to buy stock before the money comes in",
+    ],
+  },
+
+  "grant-writer": {
+    overview: [
+      "Grant writers help nonprofits, schools, local governments and researchers win funding. You find grants that fit, gather the details, write the proposal and make sure every requirement is met before the deadline. After an award, some also help with the reports funders expect.",
+      "It's closer to project management than creative writing. A proposal pulls together budgets, data, letters of support and a clear story, often from busy people who send things late. Strong grant writers are organized and persistent, and willing to tell a client when a grant isn't worth chasing.",
+    ],
+    typicalWeek: [
+      "Researching funders and checking who's eligible",
+      "Interviewing program staff to understand what they do and who it helps",
+      "Drafting sections of one or two proposals",
+      "Chasing budgets, data and attachments",
+      "Tracking deadlines, submissions and report dates",
+    ],
+    firstCustomers: [
+      "Learn the basics through a class or a grant writing association, then read winning proposals. Some funders and agencies publish them.",
+      "Volunteer to write one or two small proposals for a nonprofit you care about. Local foundations are a gentler start than federal grants.",
+      "Focus on an area you know, like education, health, the arts or the environment.",
+      "Offer a grant-readiness review: what the organization has in place, what's missing and which funders fit.",
+      "Meet people at community foundations and nonprofit associations. Smaller organizations often need help but can't hire full-time.",
+      "Keep a record of what you submitted, how much was requested and what was funded.",
+    ],
+    pricing:
+      "By the project, by the hour or on a monthly retainer covering research, writing and deadlines. Don't work for a percentage of the award. The main professional associations treat it as unethical, and funders often won't allow it. You're paid for the work whether or not the grant comes through.",
+    mistakes: [
+      "Agreeing to be paid only if the grant is won",
+      "Applying for anything available instead of what fits",
+      "Missing a small formatting or attachment rule that disqualifies the proposal",
+      "Starting a complicated application the week it's due",
+      "Promising a win. Good proposals get turned down all the time",
+    ],
+    skipIf: [
+      "Long instructions and strict rules make your eyes glaze over",
+      "Working for weeks on something that gets rejected would crush you",
+      "Reminding people again and again for documents would drive you crazy",
+    ],
+  },
+
+  "video-editor": {
+    overview: [
+      "Freelance video editors turn raw footage into something people want to watch: YouTube videos, short social clips, ads, course lessons, event recaps and company videos. You choose the best moments, set the pace, clean up the sound and add music, captions and graphics.",
+      "Steady clients are usually creators and businesses who publish every week and hate editing. Software is getting better at rough cuts and captions, so the value is moving toward judgment: knowing what to leave out, where viewers get bored and what fits this client's audience.",
+    ],
+    typicalWeek: [
+      "Sorting and backing up footage from clients",
+      "Cutting one or two long videos and a batch of short clips",
+      "Fixing sound and color, and adding captions and graphics",
+      "Working through rounds of feedback",
+      "Studying what's working on the platforms your clients use",
+    ],
+    firstCustomers: [
+      "Get comfortable in one professional editing program. At least one has a very capable free version.",
+      "Choose a type of video, such as talking-head YouTube, short clips, real estate or weddings, and make three samples in that style.",
+      "No footage? Film something simple, edit for a friend or local group, or use footage that's licensed for reuse.",
+      "Contact creators who post regularly and whose editing you could clearly improve. Send a short sample made for them, not a general pitch.",
+      "Offer a paid trial video, then suggest a monthly package.",
+      "Agree on how files are shared, how feedback is given and when drafts are due before you start.",
+    ],
+    pricing:
+      "Per finished video or as a monthly package of a set number of videos. Hourly rates are common early on, but they punish you for getting faster. Price by finished length, amount of raw footage and complexity, and limit the rounds of changes. Extra clips, thumbnails and rush jobs are natural add-ons.",
+    mistakes: [
+      "Quoting a price before asking how much raw footage there is",
+      "Keeping the only copy of a client's files on one drive",
+      "Using songs or clips without the right license",
+      "Adding flashy effects where a tighter cut would do more",
+      "Relying on one big creator for all your income",
+    ],
+    skipIf: [
+      "Long days alone at a screen, repeating the same ten seconds, sounds awful",
+      "Vague feedback like \"make it pop\" would push you over the edge",
+      "Your computer can't handle video and you can't upgrade it yet",
+    ],
+  },
+
+  recruiter: {
+    overview: [
+      "Recruiting agencies find people for jobs that companies are struggling to fill. The company pays you, usually only when someone you introduced gets hired. You learn what the employer needs, find and persuade good candidates, and keep both sides moving until an offer is signed.",
+      "It's sales twice over: you sell the company on working with you, then sell the job to people who often aren't looking. One placement can pay well. Plenty of others fall through at the last minute, after weeks of work, for reasons you couldn't control.",
+    ],
+    typicalWeek: [
+      "Searching for candidates and sending personal messages",
+      "Screening calls to learn what people want and what they can do",
+      "Calling companies to win new roles to fill",
+      "Preparing candidates for interviews and collecting feedback",
+      "Helping with offers, counteroffers and cold feet",
+    ],
+    firstCustomers: [
+      "Choose a narrow specialty, ideally in a field you've worked in, such as dental offices, construction managers or accountants. Knowing the people is your advantage.",
+      "Check your state's rules. Some states license or register employment agencies, and the rules can depend on who pays the fee and whether you place temporary staff.",
+      "Have a simple agreement ready before sending any candidate: your fee, when it's due, how long an introduction counts as yours and what happens if the person leaves early.",
+      "Call companies whose job ads have been up for weeks. They already know they have a problem.",
+      "Talk with great people in your field even when you have no job for them yet. Your network is the product.",
+      "Fill the first role quickly and carefully, then ask about the next one and for an introduction.",
+    ],
+    pricing:
+      "The most common model is a contingency fee: a percentage of the new hire's first-year salary, paid only if they're hired. For senior or hard-to-fill roles, some clients pay part of the fee upfront as a retainer. Most agreements include a replacement or partial refund if the hire leaves within a set period.",
+    mistakes: [
+      "Sending candidates before a fee agreement is signed",
+      "Taking on every role in every industry",
+      "Leaving candidates without an answer. People remember, and they talk",
+      "Spending a fee before it's been paid and the guarantee period has passed",
+      "Overlooking hiring discrimination laws, which apply to recruiters too",
+    ],
+    skipIf: [
+      "Cold outreach and frequent rejection would wear you down",
+      "You need a predictable paycheck",
+      "Losing a deal because someone changed their mind would eat at you",
+    ],
+  },
+
+  "3d-printing": {
+    overview: [
+      "A 3D printing business makes parts and products on demand: replacement knobs and brackets, prototypes for inventors, tabletop miniatures, display pieces, custom organizers and signs. Some owners sell their own designs online. Others print what local businesses and hobbyists send them.",
+      "Owning a printer isn't much of an edge, because good ones are affordable now. Design skill is. If you can measure a broken part, model a better one and print it so it holds up, you're solving a problem that a cheap online store can't.",
+    ],
+    typicalWeek: [
+      "Modeling parts, or fixing files customers send you",
+      "Starting, checking and swapping prints throughout the day",
+      "Removing supports, sanding, painting and assembling",
+      "Printer maintenance, plus working out why a print failed at hour nine",
+      "Packing orders, replying to quote requests and listing new products",
+    ],
+    firstCustomers: [
+      "Get reliable at one printer and one or two materials before buying more machines.",
+      "Learn a design program. Selling the same free models as everyone else quickly turns into a price war.",
+      "Pick a lane, such as parts for a certain hobby, props, prototypes or fixtures for local shops.",
+      "Bring samples to people who might need them: repair shops, makerspaces, small manufacturers, architects and game stores.",
+      "List a few original products online, and let sales tell you which to expand.",
+      "Read the license on any design you didn't make. Many free models can't be sold, and characters and logos usually belong to someone.",
+    ],
+    pricing:
+      "Custom work usually combines a design fee with a price per print based on material, machine time and finishing. Set a minimum order, since a tiny part takes just as much back-and-forth as a large one. For products, include failed prints, packaging, selling fees and your own time, not just the plastic.",
+    mistakes: [
+      "Charging only for material and ignoring design and finishing time",
+      "Selling models of characters or brands without permission",
+      "Making parts where failure could hurt someone, like car, climbing or medical parts",
+      "Selling toys or children's items without learning the safety testing rules, which the Consumer Product Safety Commission explains online",
+      "Running printers without good ventilation or fire precautions",
+    ],
+    skipIf: [
+      "Troubleshooting fussy machines sounds like a bad day, not a puzzle",
+      "You want to press a button and collect the money",
+      "Printers humming around the clock wouldn't work where you live",
+    ],
+  },
+
+  "it-support": {
+    overview: [
+      "Small-business IT support means being the tech person for companies too small to employ one: dental offices, law firms, shops, contractors. You set up computers and accounts, fix Wi-Fi and printers, manage backups and security, and answer when something stops working.",
+      "You start out fixing problems, but the better business is preventing them. Many providers move to monthly plans where clients pay for monitoring, updates and support. That makes income steady and rewards you for keeping things quiet. It also makes you responsible for things that matter, such as backups that really restore.",
+    ],
+    typicalWeek: [
+      "Remote support for logins, email, printers and slow computers",
+      "On-site visits to install equipment or track down network problems",
+      "Checking backups, updates and security alerts",
+      "Setting up accounts for new employees and closing them for people who leave",
+      "Explaining options and costs in plain language",
+    ],
+    firstCustomers: [
+      "Be honest about your level. Entry-level certifications or time on a help desk give you a base, and clients like seeing them.",
+      "Start with small offices where you know someone, and keep the first jobs simple.",
+      "Offer a fixed-price technology checkup covering backups, passwords, updates, Wi-Fi and old equipment, with a short list of what to fix first.",
+      "Turn each checkup into a monthly plan instead of waiting for the next emergency.",
+      "Get general and professional liability insurance, and use a written agreement covering response times and what's not included.",
+      "Meet accountants, office managers, electricians and phone installers. They're often first to hear about IT trouble.",
+    ],
+    pricing:
+      "Hourly or per visit for one-off fixes, and a monthly fee per user or per device for ongoing support. Projects like an office move are usually quoted separately. Be exact about what the monthly plan covers and what after-hours emergencies cost.",
+    mistakes: [
+      "Assuming backups work without ever testing a restore",
+      "Being available day and night without charging for it",
+      "Storing client passwords carelessly",
+      "Taking on clients with strict rules, such as medical offices, before you understand those rules",
+      "Talking in jargon, which makes owners feel stupid and trust you less",
+    ],
+    skipIf: [
+      "Urgent calls in the middle of other work would fray your nerves",
+      "Patiently helping frustrated people isn't your strong suit",
+      "You don't want to keep studying. Security threats and tools never stop changing",
+    ],
+  },
+
+  "real-estate-photographer": {
+    overview: [
+      "Real estate photographers shoot homes, rentals and commercial spaces so they stand out online. A typical job covers interiors, exteriors and often extras such as drone shots, video walkthroughs, floor plans or 3D tours. Agents are the main clients, along with builders, vacation rental hosts and property managers.",
+      "It's a more repeatable kind of photography. The goal isn't your artistic vision. It's bright, straight, accurate pictures, delivered fast, every time. Agents who find someone dependable tend to keep booking them, so a handful of loyal clients can fill much of your calendar.",
+    ],
+    typicalWeek: [
+      "Several shoots, scheduled around daylight, weather and sellers",
+      "Moving a bin, straightening a pillow and turning on every light",
+      "Editing the same evening, or sending photos to an editing service",
+      "Delivering files, often by the next day",
+      "Driving between properties and confirming bookings",
+    ],
+    firstCustomers: [
+      "Practice on your own home and friends' homes until your vertical lines are straight and windows aren't blown out.",
+      "Build a small portfolio of complete homes, not just your ten best shots. Agents want to see what a whole listing looks like.",
+      "If you plan to fly a drone for work in the US, get the FAA's Part 107 remote pilot certificate first. Real estate work counts as commercial, even with a small drone.",
+      "Email agents with active listings and weak photos. Be kind about it, and offer a discounted first shoot.",
+      "Visit open houses and brokerage meetings. One happy agent can introduce you to a whole office.",
+      "Make booking simple: clear packages, online scheduling and a promised delivery time.",
+    ],
+    pricing:
+      "Usually a package price based on the size of the property, with add-ons for drone photos, video, floor plans, twilight shots and rush delivery. Include travel and editing time when you set your rates. State in writing how the photos may be used, since builders or designers may want to use them too.",
+    mistakes: [
+      "Flying a drone for pay without certification, or near an airport without permission",
+      "Editing out real flaws like power lines or damage, which can mislead buyers",
+      "Delivering late, when a listing is waiting to go live",
+      "Having no backup camera, batteries or memory cards",
+      "Competing only on price with large photo companies",
+    ],
+    skipIf: [
+      "You want creative freedom in every shoot",
+      "Tight turnarounds and evening editing don't suit your life",
+      "Your area has few home sales. Demand rises and falls with the market",
+    ],
+  },
+
+  "graphic-designer": {
+    overview: [
+      "Freelance graphic designers make the visual things businesses need: logos, menus, packaging, social media graphics, brochures, signs and presentations. Some stay generalists for local clients. Others specialize, in packaging or book covers for example, and work with clients anywhere.",
+      "Templates and AI image tools have taken over much of the quick, cheap work. What clients still pay for is thinking: understanding who they're trying to reach, making everything look like it belongs together and preparing files that print correctly. You're a problem solver with good taste, not a pair of hands.",
+    ],
+    typicalWeek: [
+      "A kickoff call to learn what a client needs and why",
+      "Sketching and developing concepts",
+      "Revising designs based on feedback",
+      "Preparing final files for print and web",
+      "Updating your portfolio, sending proposals and following up on invoices",
+    ],
+    firstCustomers: [
+      "Build a portfolio of four to six projects. Made-up briefs are fine if you label them, and showing your reasoning helps.",
+      "Do one real project for a local business or nonprofit, with a clear scope and permission to show it.",
+      "Offer something specific, like \"menus and signs for restaurants,\" rather than \"graphic design services.\"",
+      "Look for businesses that are opening, moving or rebranding. They need everything at once.",
+      "Get to know printers, web designers, copywriters and marketing agencies, who often pass design work along.",
+      "Use a written agreement and take a deposit, even with friendly clients.",
+    ],
+    pricing:
+      "Usually by the project, with a deposit upfront and the balance due before final files are handed over. Regular clients may prefer a monthly retainer for a set amount of work. Spell out how many concepts and revisions are included, and who owns the design and source files at the end.",
+    mistakes: [
+      "Starting to design before anyone has agreed on the goal",
+      "Offering unlimited revisions",
+      "Using fonts, photos or AI-generated images without checking the license terms",
+      "Handing over final files before the last payment",
+      "Showing ten options when two strong ones would do",
+    ],
+    skipIf: [
+      "Seeing a client pick your least favorite version would ruin your week",
+      "You want to make art for yourself, not solve other people's problems",
+      "Finding clients and talking about money is something you'd avoid",
+    ],
+  },
 };
